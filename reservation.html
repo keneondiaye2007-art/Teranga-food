@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+   
+</head>
+
+<body>
+  <div class="menu">
+        <!-- Le logo -->
+        <div class="logo">
+            <img src="logo.jpeg" alt="">
+        </div>
+        <!-- Le logo -->
+
+        <input type="checkbox" id="menuToggle" class="menu-checkbox" />
+
+        <!-- Le label est le bouton burger visuel -->
+        <label for="menuToggle" class="menu-toggle" aria-label="Ouvrir le menu">
+            <span></span>
+        </label>
+
+        <!-- Le menu  -->
+        <nav class="nav">
+            <a href="index.html">Acceuil</a>
+            <a href="about.html">A propos</a>
+            <a href="reservation.html">Réservation</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="menu.html">Menu</a>
+        </nav>
+    </div>
+
+    <title>Réservation Restaurant Sénégalais</title>
+        
+</head>
+
+<body>
+
+    <div class="reservation-box">
+        <h1>Réservation</h1>
+
+        <form>
+            
+            <div class="input-box">
+                <label>Nom complet</label>
+                <input type="text" placeholder="Entrez votre nom" required>
+            </div>
+
+            <div class="input-box">
+                <label>Email</label>
+                <input type="email" placeholder="Entrez votre email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Téléphone</label>
+                <input type="tel" placeholder="Entrez votre numéro" required>
+            </div>
+
+            <div class="input-box">
+                <label>Date</label>
+                <input type="date" required>
+            </div>
+
+            <div class="input-box">
+                <label>Heure</label>
+                <input type="time" required>
+            </div>
+
+            <div class="input-box">
+                <label>Nombre de personnes</label>
+                <select>
+                    <option>1 personne</option>
+                    <option>2 personnes</option>
+                    <option>3 personnes</option>
+                    <option>4 personnes</option>
+                    <option>5 personnes</option>
+                    <option>6+ personnes</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Message</label>
+                <textarea rows="4" placeholder="Votre message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Réserver Maintenant
+            </button>
+
+        </form>
+    </div>
+
+</body>
+</html>
